@@ -2873,6 +2873,14 @@ SUMMARY:Unbalanced optimal transport: models\, numerical methods and application
 UID:a3caa54b8a0fdf8a3146eae9da9541b7@ljk-seminars
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Speaker: Averil AUSSEDAT\nSeries: AMAC: EDP-AIRSEA-CVGI
+DURATION:PT1H
+LOCATION:IMAG 106
+DTSTART:20270218T103000Z
+SUMMARY:TBA
+UID:c0be62cc697180405ddb4f4701c0095a@ljk-seminars
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Speaker: Doriane Perard\nSeries: AMAC: CASC
 DURATION:PT1H
 LOCATION:IMAG 206
@@ -4782,14 +4790,6 @@ LOCATION:Salle 106 - Batiment IMAG
 DTSTART:20180927T120000Z
 SUMMARY:Détection de ruptures sur arbre pour l'inférence de scénarios évolutifs à partir de l'observation d'espèces actuelles
 UID:8c9d4d30710a91e1de724162c5f6e98d@ljk-seminars
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Speaker: Averil AUSSEDAT\nSeries: AMAC: EDP-AIRSEA-CVGI
-DURATION:PT1H
-LOCATION:IMAG 106
-DTSTART:20261126T103000Z
-SUMMARY:TBA
-UID:6526885b714930e149cb4075157ff17e@ljk-seminars
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Speaker: Antoine Lemoine\nSeries: Modèles et Algorithmes Déterministes: EDP-MOISE-MGMI
